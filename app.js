@@ -34,7 +34,10 @@ const catalogItems=[
 {src:'/assets/images/23-bulk-puja-vessels.jpg',galleryCat:'Decorative',name:'Bulk Puja Vessels',desc:'A collection of puja vessels arranged for quantity enquiries.',cat:'Decorative Products'},
 {src:'/assets/images/25-handcrafted-copper-detail.jpg',galleryCat:'Copper',name:'Handcrafted Copper Detail',desc:'Decorative copper vessel with engraved detailing.',cat:'Traditional Indian Handicraft Products'},
 {src:'/assets/images/26-copper-wafaring-water-bowl.jpg',galleryCat:'Copper',name:'Copper Wafaring Water Bowl',desc:'Copper Wafaring Water Bowl · Size 3", 4", 5", 6".',cat:'Copper Buddhist Puja Items'},
-{src:'/assets/images/27-bell-and-darje.jpg',galleryCat:'Decorative',name:'Bell & Darje',desc:'Traditional bell and dorje set for Buddhist puja use.',cat:'Copper Buddhist Puja Items'}
+{src:'/assets/images/27-bell-and-darje.jpg',galleryCat:'Decorative',name:'Bell & Darje',desc:'Traditional bell and dorje set for Buddhist puja use.',cat:'Copper Buddhist Puja Items'},
+{src:'/assets/images/29-sankh.jpg',galleryCat:'Sankh',name:'Sankh',desc:'Sacred white conch shell, presented for traditional use.',cat:'Sankh'},
+{src:'/assets/images/30-copper-wafaring-water-bowl-bulk.jpg',galleryCat:'Copper',name:'Copper Wafaring Water Bowl',desc:'Copper Wafaring Water Bowl · Size 3", 4", 5", 6" prepared for bulk enquiries.',cat:'Copper Buddhist Puja Items'},
+{src:'/assets/images/31-copper-wafaring-water-bowl-detail.jpg',galleryCat:'Copper',name:'Copper Wafaring Water Bowl',desc:'Close view of handcrafted Copper Wafaring Water Bowl · Size 3", 4", 5", 6".',cat:'Copper Buddhist Puja Items'}
 ];
 const photos=catalogItems.map(item=>({src:item.src,category:item.galleryCat,alt:item.name}));
 const products=catalogItems.map(item=>[item.name,item.desc,item.cat,item.src]);
