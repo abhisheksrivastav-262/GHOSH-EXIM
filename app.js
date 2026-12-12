@@ -15,7 +15,7 @@ const catalogItems=[
 {src:'/assets/images/03-silver-puja-collection.jpg',galleryCat:'Decorative',name:'Traditional Silver & Gold Collection',desc:'Decorative silver and gold religious products.',cat:'Decorative Products'},
 {src:'/assets/images/05-copper-bowl-range.jpg',galleryCat:'Copper',name:'Copper Bowl Range',desc:'Copper puja bowls shown in multiple sizes.',cat:'Copper Puja Products'},
 {src:'/assets/images/06-copper-aarti-set.jpg',galleryCat:'Copper',name:'Copper Serkim',desc:'Copper Serkim with a traditional embossed finish.',cat:'Copper Buddhist Puja Items'},
-{src:'/assets/images/07-bulk-copper-bowls.jpg',galleryCat:'Copper',name:'Bulk Copper Puja Bowls',desc:'A collection of copper bowls prepared for quantity enquiries.',cat:'Copper Puja Products'},
+{src:'/assets/images/07-bulk-copper-bowls.jpg',galleryCat:'Copper',name:'Copper Butter Lamp',desc:'A collection of handmade copper butter lamps prepared for quantity enquiries.',cat:'Copper Buddhist Puja Items'},
 {src:'/assets/images/08-copper-diya.jpg',galleryCat:'Copper',name:'Copper Butter Lamp',desc:'Handmade copper butter lamp for traditional Buddhist puja settings.',cat:'Copper Buddhist Puja Items'},
 {src:'/assets/images/09-silver-puja-vessel.jpg',galleryCat:'Decorative',name:'Copper Butter Lamp',desc:'Handmade copper butter lamp for traditional Buddhist practice.',cat:'Copper Buddhist Puja Items'},
 {src:'/assets/images/10-copper-pair.jpg',galleryCat:'Copper',name:'Copper Butter Lamp',desc:'Handmade copper butter lamp shown as a pair.',cat:'Copper Buddhist Puja Items'},
@@ -33,7 +33,7 @@ const catalogItems=[
 {src:'/assets/images/22-silver-ornate-product.jpg',galleryCat:'Decorative',name:'Silver Ornate Product',desc:'Traditional silver-tone decorative religious product.',cat:'Decorative Products'},
 {src:'/assets/images/23-bulk-puja-vessels.jpg',galleryCat:'Decorative',name:'Bulk Puja Vessels',desc:'A collection of puja vessels arranged for quantity enquiries.',cat:'Decorative Products'},
 {src:'/assets/images/25-handcrafted-copper-detail.jpg',galleryCat:'Copper',name:'Handcrafted Copper Detail',desc:'Decorative copper vessel with engraved detailing.',cat:'Traditional Indian Handicraft Products'},
-{src:'/assets/images/26-copper-wafaring-water-bowl.jpg',galleryCat:'Copper',name:'Copper Serkim',desc:'Copper Serkim set shown in multiple sizes.',cat:'Copper Buddhist Puja Items'},
+{src:'/assets/images/26-copper-wafaring-water-bowl.jpg',galleryCat:'Copper',name:'Copper Wafaring Water Bowl',desc:'Copper Wafaring Water Bowl set shown in multiple sizes.',cat:'Copper Buddhist Puja Items'},
 {src:'/assets/images/27-bell-and-darje.jpg',galleryCat:'Decorative',name:'Bell & Darje',desc:'Traditional bell and dorje set for Buddhist puja use.',cat:'Copper Buddhist Puja Items'}
 ];
 const photos=catalogItems.map(item=>({src:item.src,category:item.galleryCat,alt:item.name}));
